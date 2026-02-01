@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Outputs
+*.txt
+transcript*.txt
+*transcript*
+*transcriptie*
+
+# Audacity projects and archives
+*.aup
+*.aup3
+*.au
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
